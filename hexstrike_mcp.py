@@ -5463,6 +5463,8 @@ def main():
     except Exception as e:
         logger.error(f"💥 Error starting MCP server: {str(e)}")
         import traceback
+import utils.transport
+import utils.session
         logger.error(traceback.format_exc())
         sys.exit(1)
 
